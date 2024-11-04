@@ -1,0 +1,3 @@
+The code has two main files, [xbox_control.py](https://github.com/Caedjoe/High-School-Blimp-Kit/blob/main/Software/Controller%20Files/xbox_control.py) ([Python](https://www.python.org/)) and [blimp_script.py](https://github.com/Caedjoe/High-School-Blimp-Kit/blob/main/Software/Blimp%20Python%20Files/blimp_script.py) ([MicroPython](https://micropython.org/)). 
+
+The Xbox control file contains all variables for tuning the blimps motor strengths and can be quickly modified. The blimp_script.py file is on the blimp's microcontroller itself and has multiple steps in order to modify and place on the blimp. the sub-pages will show you how to modify these files and guide you through changing the blimp (if needed).
